@@ -1,0 +1,64 @@
+project_id = "vyppvdpjpntcrmdvqdpn"
+
+[functions.leaves]
+verify_jwt = false
+
+[functions.payroll]
+verify_jwt = false
+
+[functions.employees]
+verify_jwt = false
+
+[functions.assets]
+verify_jwt = false
+
+[functions.projects]
+verify_jwt = false
+
+[functions.tasks]
+verify_jwt = false
+
+[functions.documents]
+verify_jwt = false
+
+[functions.departments]
+verify_jwt = false
+
+[functions.leave-escalation]
+verify_jwt = false
+
+[functions.hr-chat]
+verify_jwt = false
+
+[functions.business-rules]
+verify_jwt = false
+
+[functions.helpdesk]
+verify_jwt = false
+
+[functions.attendance]
+verify_jwt = false
+
+[functions.document-requests]
+verify_jwt = false
+
+[functions.company-events]
+verify_jwt = false
+
+[functions.performance]
+verify_jwt = false
+
+[functions.recruitment]
+verify_jwt = false
+
+[functions.lms]
+verify_jwt = false
+
+[functions.expenses]
+verify_jwt = false
+
+[functions.referrals]
+verify_jwt = false
+
+[functions.holidays]
+verify_jwt = false
